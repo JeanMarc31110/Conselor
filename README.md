@@ -59,3 +59,20 @@ Sous Linux : `.venv/bin/python -m pip install -r requirements.txt`.
 Le projet n'a pas encore de binaire autonome ni d'installateur avec désinstallation. Le lancement dépend de Python 3.11 ou plus récent, de Frida, d'un client poker local et d'un moteur externe installé et authentifié (Codex par défaut, Cursor en option). Une Release ne doit donc pas être présentée comme autonome avant qu'un parcours d'installation et de désinstallation soit défini et testé sur une machine Windows propre.
 
 Ne pas inclure les bases HUD/notes SQLite, leurs fichiers WAL/SHM ou sauvegardes, les historiques de mains, captures, journaux, `.venv`, fichiers `.env`, ni états locaux d'authentification. Le `solvia.json` fourni contient les valeurs applicatives par défaut ; toute configuration personnalisée doit être vérifiée avant distribution. Les grilles JSON sous `data/solver` sont des données applicatives distinctes. Avant une Release GitHub, fixer une version et une licence, préparer des notes de version, valider le paquet filtré et ses sommes de contrôle, puis vérifier l'installation, le lancement, la mise à niveau et la désinstallation sur un poste propre. Aucune Release n'est générée ou publiée par le dépôt pour le moment.
+
+
+## Bases de plus de 100 Mo
+
+Quatre bases dépassent la limite de 100 Mo de GitHub. Elles sont donc envoyées en paquets, dans `data_parts/`, et non dans leur emplacement d'origine.
+
+Pour les reconstituer :
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\reassemble_db.ps1
+```
+
+```text
+py -3.11 .\reassemble_db.py
+```
+
+Les scripts vérifient le SHA256. Le script Python exécute aussi `PRAGMA quick_check`. Détails dans `data_parts/README.md`.
