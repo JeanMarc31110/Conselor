@@ -1,0 +1,874 @@
+{
+  "viewName": "Temps de poker restant : 147 h 18 m Aldib VIII - Hold'em No Limit 0,05 €/0,10 € EUR - Connecté en tant que Marco130862",
+  "table_token": "Aldib VIII - Hold'em No Limit 0,05 €/0,10 €",
+  "hwnd": "0x21e076e",
+  "timestamp": 1795814146719,
+  "signals": {
+    "seats": [
+      {
+        "seat": 1,
+        "pos": [
+          123.69120025634766,
+          191.28709411621094
+        ],
+        "shown": false,
+        "name": ""
+      },
+      {
+        "seat": 2,
+        "pos": [
+          275,
+          145
+        ],
+        "shown": true,
+        "name": "OpponentSeat2"
+      },
+      {
+        "seat": 3,
+        "pos": [
+          308.69189453125,
+          38.287899017333984
+        ],
+        "shown": false,
+        "name": ""
+      },
+      {
+        "seat": 4,
+        "pos": [
+          300,
+          -25
+        ],
+        "shown": true,
+        "name": ""
+      },
+      {
+        "seat": 5,
+        "pos": [
+          0,
+          -125
+        ],
+        "shown": true,
+        "name": "Temps 12 secondes"
+      },
+      {
+        "seat": 6,
+        "pos": [
+          -5.306000232696533,
+          -133.71060180664062
+        ],
+        "shown": false,
+        "name": ""
+      },
+      {
+        "seat": 7,
+        "pos": [
+          -300,
+          -25
+        ],
+        "shown": true,
+        "name": "OpponentSeat7"
+      },
+      {
+        "seat": 8,
+        "pos": [
+          -310.30279541015625,
+          38.28779983520508
+        ],
+        "shown": false,
+        "name": ""
+      },
+      {
+        "seat": 9,
+        "pos": [
+          -275,
+          145
+        ],
+        "shown": true,
+        "name": "OpponentSeat9"
+      },
+      {
+        "seat": 10,
+        "pos": [
+          0,
+          198
+        ],
+        "shown": true,
+        "name": "OpponentSeat10"
+      }
+    ],
+    "buttons": [
+      {
+        "button": 1,
+        "type": ".?AVCocosNodeButtonWidgetImpl@@",
+        "shown": false,
+        "opacity": 255,
+        "bright": false,
+        "enabled": false,
+        "btnVis": false,
+        "ctrlVis": true,
+        "texts": [
+          {
+            "text": "Passer",
+            "shown": true
+          }
+        ]
+      },
+      {
+        "button": 2,
+        "type": ".?AVCocosNodeButtonWidgetImpl@@",
+        "shown": false,
+        "opacity": 255,
+        "bright": false,
+        "enabled": false,
+        "btnVis": true,
+        "ctrlVis": true,
+        "texts": [
+          {
+            "text": "Check",
+            "shown": true
+          }
+        ]
+      },
+      {
+        "button": 3,
+        "type": ".?AVCocosNodeButtonWidgetImpl@@",
+        "shown": false,
+        "opacity": 255,
+        "bright": false,
+        "enabled": false,
+        "btnVis": true,
+        "ctrlVis": true,
+        "texts": [
+          {
+            "text": "Miser\n1 BB",
+            "shown": true
+          }
+        ]
+      },
+      {
+        "button": 4,
+        "type": ".?AVCocosNodeButtonWidgetImpl@@",
+        "shown": false,
+        "opacity": 255,
+        "bright": false,
+        "enabled": false,
+        "btnVis": false,
+        "ctrlVis": true,
+        "texts": [
+          {
+            "text": "Call \n1000",
+            "shown": true
+          }
+        ]
+      },
+      {
+        "button": 5,
+        "type": ".?AVCocosNodeButtonWidgetImpl@@",
+        "shown": false,
+        "opacity": 255,
+        "bright": false,
+        "enabled": false,
+        "btnVis": false,
+        "ctrlVis": true,
+        "texts": [
+          {
+            "text": "Call \n1000",
+            "shown": true
+          }
+        ]
+      }
+    ],
+    "bets": [
+      {
+        "index": 0,
+        "pos": [
+          0.53875732421875,
+          45
+        ],
+        "shown": true,
+        "labels": [
+          {
+            "text": "5,6 BB",
+            "shown": true,
+            "pos": [
+              14,
+              18.605632781982422
+            ]
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "pos": [
+          -36,
+          45
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "pos": [
+          -11,
+          45
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              14,
+              1.0199999809265137
+            ]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "pos": [
+          -156,
+          91
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "pos": [
+          14,
+          45
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "pos": [
+          -71,
+          28
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "pos": [
+          -156,
+          69
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "pos": [
+          49,
+          28
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "pos": [
+          -156,
+          113
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "pos": [
+          -57,
+          -15
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "pos": [
+          -191.27346801757812,
+          17
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "pos": [
+          -227,
+          49
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "pos": [
+          -159.5755157470703,
+          133
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "3 BB",
+            "shown": false,
+            "pos": [
+              22,
+              20.064897537231445
+            ]
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "pos": [
+          39.32244873046875,
+          186
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "pos": [
+          94,
+          183
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "pos": [
+          166.48980712890625,
+          149
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "pos": [
+          205,
+          49
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "pos": [
+          191.2734375,
+          17
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "",
+            "shown": false,
+            "pos": [
+              22,
+              1.100000023841858
+            ]
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "pos": [
+          -9.795928955078125,
+          -15
+        ],
+        "shown": false,
+        "labels": [
+          {
+            "text": "3 BB",
+            "shown": false,
+            "pos": [
+              22,
+              20.064897537231445
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "gaps": {
+    "seatBets": [
+      {
+        "seat": 1,
+        "pos": [
+          123.69120025634766,
+          191.28709411621094
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": ""
+      },
+      {
+        "seat": 2,
+        "pos": [
+          275,
+          145
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": "OpponentSeat2"
+      },
+      {
+        "seat": 3,
+        "pos": [
+          308.69189453125,
+          38.287899017333984
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": ""
+      },
+      {
+        "seat": 4,
+        "pos": [
+          300,
+          -25
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": ""
+      },
+      {
+        "seat": 5,
+        "pos": [
+          0,
+          -125
+        ],
+        "amounts": [],
+        "stack": "97,5 BB",
+        "name": "Temps 12 secondes"
+      },
+      {
+        "seat": 6,
+        "pos": [
+          -5.306000232696533,
+          -133.71060180664062
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": ""
+      },
+      {
+        "seat": 7,
+        "pos": [
+          -300,
+          -25
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": "OpponentSeat7"
+      },
+      {
+        "seat": 8,
+        "pos": [
+          -310.30279541015625,
+          38.28779983520508
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": ""
+      },
+      {
+        "seat": 9,
+        "pos": [
+          -275,
+          145
+        ],
+        "amounts": [],
+        "stack": "104 BB",
+        "name": "OpponentSeat9"
+      },
+      {
+        "seat": 10,
+        "pos": [
+          0,
+          198
+        ],
+        "amounts": [],
+        "stack": null,
+        "name": "OpponentSeat10"
+      }
+    ],
+    "potTexts": [
+      {
+        "text": "Pot : 5,6 BB",
+        "shown": true
+      }
+    ]
+  },
+  "cards": [
+    {
+      "hero": [],
+      "board": [
+        {
+          "truncated": false,
+          "resources": [
+            {
+              "depth": 5,
+              "shown": true,
+              "name": "card",
+              "path": [
+                "Board",
+                "#28",
+                "<unnamed:1>",
+                "#0",
+                "<unnamed:2>",
+                "#0",
+                "<unnamed:3>",
+                "#0",
+                "Node",
+                "#0",
+                "card"
+              ],
+              "tag": 34259,
+              "resourceName": null,
+              "frame": "0x318d1f38",
+              "frameRect": [
+                0,
+                0,
+                134,
+                186
+              ],
+              "texture": "0x30b720c0",
+              "textureNameId": 284,
+              "textureResourceName": null,
+              "texturePixels": {
+                "width": 134,
+                "height": 186
+              },
+              "cardCode": "6H",
+              "cardPixelMatch": {
+                "best": "6H",
+                "mismatch": 0.013105,
+                "alpha_mismatch": 0.0,
+                "next_mismatch": 0.303721
+              }
+            },
+            {
+              "depth": 5,
+              "shown": true,
+              "name": "card",
+              "path": [
+                "Board",
+                "#29",
+                "<unnamed:1>",
+                "#0",
+                "<unnamed:2>",
+                "#0",
+                "<unnamed:3>",
+                "#0",
+                "Node",
+                "#0",
+                "card"
+              ],
+              "tag": 34259,
+              "resourceName": null,
+              "frame": "0x318d0f68",
+              "frameRect": [
+                0,
+                0,
+                134,
+                186
+              ],
+              "texture": "0x30b72010",
+              "textureNameId": 318,
+              "textureResourceName": null,
+              "texturePixels": {
+                "width": 134,
+                "height": 186
+              },
+              "cardCode": "2C",
+              "cardPixelMatch": {
+                "best": "2C",
+                "mismatch": 0.013105,
+                "alpha_mismatch": 0.0,
+                "next_mismatch": 0.347026
+              }
+            },
+            {
+              "depth": 5,
+              "shown": true,
+              "name": "card",
+              "path": [
+                "Board",
+                "#30",
+                "<unnamed:1>",
+                "#0",
+                "<unnamed:2>",
+                "#0",
+                "<unnamed:3>",
+                "#0",
+                "Node",
+                "#0",
+                "card"
+              ],
+              "tag": 34259,
+              "resourceName": null,
+              "frame": "0x318d1dc8",
+              "frameRect": [
+                0,
+                0,
+                134,
+                186
+              ],
+              "texture": "0x30b71cf8",
+              "textureNameId": 292,
+              "textureResourceName": null,
+              "texturePixels": {
+                "width": 134,
+                "height": 186
+              },
+              "cardCode": "QH",
+              "cardPixelMatch": {
+                "best": "QH",
+                "mismatch": 0.013105,
+                "alpha_mismatch": 0.0,
+                "next_mismatch": 0.327789
+              }
+            }
+          ]
+        }
+      ],
+      "seats": [
+        {
+          "seat": 5,
+          "truncated": false,
+          "resources": [
+            {
+              "depth": 7,
+              "shown": true,
+              "name": "card",
+              "path": [
+                "Cards_Large_2",
+                "#3",
+                "<unnamed:1>",
+                "#0",
+                "<unnamed:2>",
+                "#0",
+                "<unnamed:3>",
+                "#0",
+                "<unnamed:4>",
+                "#0",
+                "<unnamed:5>",
+                "#0",
+                "Node",
+                "#0",
+                "card"
+              ],
+              "tag": 34259,
+              "resourceName": null,
+              "frame": "0x318d1190",
+              "frameRect": [
+                0,
+                0,
+                134,
+                186
+              ],
+              "texture": "0x2b89cdd8",
+              "textureNameId": 369,
+              "textureResourceName": null,
+              "texturePixels": {
+                "width": 134,
+                "height": 186
+              },
+              "cardCode": "AD",
+              "cardPixelMatch": {
+                "best": "AD",
+                "mismatch": 0.013102,
+                "alpha_mismatch": 0.0,
+                "next_mismatch": 0.101369
+              }
+            },
+            {
+              "depth": 7,
+              "shown": true,
+              "name": "card",
+              "path": [
+                "Cards_Large_2",
+                "#4",
+                "<unnamed:1>",
+                "#0",
+                "<unnamed:2>",
+                "#0",
+                "<unnamed:3>",
+                "#0",
+                "<unnamed:4>",
+                "#0",
+                "<unnamed:5>",
+                "#0",
+                "Node",
+                "#0",
+                "card"
+              ],
+              "tag": 34259,
+              "resourceName": null,
+              "frame": "0x318d13b8",
+              "frameRect": [
+                0,
+                0,
+                134,
+                186
+              ],
+              "texture": "0x30b72bc0",
+              "textureNameId": 332,
+              "textureResourceName": null,
+              "texturePixels": {
+                "width": 134,
+                "height": 186
+              },
+              "cardCode": "3S",
+              "cardPixelMatch": {
+                "best": "3S",
+                "mismatch": 0.013102,
+                "alpha_mismatch": 0.0,
+                "next_mismatch": 0.089317
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_fixture_source": {
+    "capture": "session-20261127-220437-202813-pokerstars.jsonl",
+    "line": 859,
+    "kind": "snapshot; opponent names removed; only visible pixel-confirmed card resources retained"
+  }
+}

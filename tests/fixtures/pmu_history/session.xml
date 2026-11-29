@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session sessioncode="fixture-session">
+  <game gamecode="g-3bet-fold">
+    <general><startdate>2026-11-09 10:00:00</startdate><players>
+      <player name="Open" win="0" rakeamount="0"/><player name="Élodie" win="0" rakeamount="0"/><player name="BB" win="3" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="Open" type="1" sum="0,50"/><action player="BB" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="Open">SA DK</cards><cards type="Pocket" player="Élodie">H9 C9</cards>
+      <action player="Open" type="23" sum="2"/><action player="Élodie" type="23" sum="7"/>
+      <action player="BB" type="0" sum="0"/><action player="Open" type="23" sum="16"/><action player="Élodie" type="0" sum="0"/>
+    </round>
+  </game>
+  <game gamecode="g-open-cbet">
+    <general><startdate>2026-11-09 10:01:00</startdate><players>
+      <player name="Open" win="5" rakeamount="0"/><player name="Caller" win="0" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="Open" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="Open">SA DK</cards><action player="Open" type="23" sum="2"/><action player="Caller" type="3" sum="2"/></round>
+    <round no="2"><cards type="Flop">S2 H4 D6</cards><action player="Open" type="5" sum="2"/><action player="Caller" type="0" sum="0"/></round>
+    <round no="3"><cards type="Turn">C8</cards></round>
+    <round no="4"><cards type="River">S3</cards></round>
+  </game>
+  <game gamecode="g-check-raise">
+    <general><startdate>2026-11-09 10:02:00</startdate><players>
+      <player name="Raiseur" win="8" rakeamount="0"/><player name="Betteur" win="0" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="Raiseur" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="Raiseur">HA DK</cards><action player="Raiseur" type="23" sum="2"/><action player="Betteur" type="3" sum="2"/></round>
+    <round no="2"><cards type="Flop">S2 H4 D6</cards><action player="Raiseur" type="4" sum="0"/><action player="Betteur" type="5" sum="2"/><action player="Raiseur" type="23" sum="7"/></round>
+    <round no="3"><cards type="Turn">C8</cards></round><round no="4"><cards type="River">S3</cards></round>
+  </game>
+  <game gamecode="g-river-shown">
+    <general><startdate>2026-11-09 10:03:00</startdate><players>
+      <player name="Mïro" win="10" rakeamount="0"/><player name="Other" win="0" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="Mïro" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="Mïro">DA DK</cards></round>
+    <round no="2"><cards type="Flop">S2 H4 D6</cards></round><round no="3"><cards type="Turn">C8</cards></round>
+    <round no="4"><cards type="River">SA</cards><action player="Mïro" type="3" sum="3,50"/></round>
+  </game>
+  <game gamecode="g-river-hidden">
+    <general><startdate>2026-11-09 10:04:00</startdate><players>
+      <player name="Caché" win="10" rakeamount="0"/><player name="Other" win="0" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="Caché" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="Caché">X X</cards></round>
+    <round no="2"><cards type="Flop">S2 H4 D6</cards></round><round no="3"><cards type="Turn">C8</cards></round>
+    <round no="4"><cards type="River">SA</cards><action player="Caché" type="3" sum="2"/></round>
+  </game>
+  <game gamecode="g-incomplete">
+    <general><startdate>2026-11-09 10:05:00</startdate><players>
+      <player name="EnCours" win="0" rakeamount="0"/><player name="Other" win="0" rakeamount="0"/>
+    </players></general>
+    <round no="0"><action player="EnCours" type="2" sum="1"/></round>
+    <round no="1"><cards type="Pocket" player="EnCours">X X</cards><action player="EnCours" type="23" sum="2"/></round>
+  </game>
+</session>

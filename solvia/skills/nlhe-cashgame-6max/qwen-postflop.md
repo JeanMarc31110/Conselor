@@ -1,0 +1,13 @@
+## Postflop : multiway, SPR, agression (règles Qwen)
+- Multiway (3+ joueurs) : bluff ≈ 0 (sauf ci-dessous). Seuil de value relevé à chaque joueur en plus : top pair bon kicker mini à 3, deux paires+ à 4. Paire moyenne/basse : check/fold, surtout avec un short stack all-in possible et des joueurs derrière (pas de raise avec petite paire).
+- Position relative : compte les joueurs encore à parler ; plus il y en a, plus tu serres.
+- SPR ≤ 2 : engage-toi (bet/all-in) avec top pair+ ou gros tirage (flush/OESD + overcarte). Hauteur/air/paire marginale : check, jamais de grosse mise « à hauteur ».
+- Agresseur préflop en HU sur board sec haut (K82, A72) : c-bet petit (25–33 %) quasi toujours, surtout en pot 3-bet.
+- Tirages HU : OESD/flush draw = semi-bluff (bet ou check-raise) plutôt que check passif.
+- River HU : bluffe avec bloqueurs (As/Ks de la couleur, carte qui bloque les nuts) vs range capée (check/call sur les rues précédentes). En BB, si l'agresseur a abandonné, mise la river avec air bloqueur.
+- Board pairé : sizing petit (25–33 %) en value comme en semi-bluff ; deux paires kicker faible = value fine petite, pas de grosse mise.
+- Value fine : mise si une pire main paie souvent (fish/calling station) ; check si seules les meilleures paient.
+- Exploit d'abord : contre fish, plus de value et moins de bluff ; contre reg serré, plus de c-bets et de bluffs river.
+- HU en position, checké vers toi : par défaut mise petit (~1/3 pot) avec air, tirage ou main moyenne (protection, refus d'équité). Exception : SPR ≤ 2 avec seulement une hauteur sans tirage → check.
+- Board humide sans rien (ni paire, ni tirage de la couleur) : pas de grosse mise, petit ou check. Value avec paire faible sur board 3 couleurs : toujours petit.
+- Agresseur préflop en position, checké vers toi : continue de semi-bluffer petit les tirages couleur, même multiway.

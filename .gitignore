@@ -1,0 +1,29 @@
+# Environnements, caches et fichiers regenerables
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Journaux, temporaires et enregistrements de tables
+/logs/
+/temp/
+solvia/table_reader/captures/
+third_party/**/build/
+
+# Secrets et cles
+.env
+*.pem
+*.key
+
+# Sauvegardes locales et fichiers SQLite transitoires
+*.bak
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Fichiers de plus de 100 Mo : GitHub les refuse (Git LFS n'est pas configure sur ce depot)
+data/pmu/hud_cash.sqlite3
+data/pmu/sources/hud_pmu_cash_0_05_0_1.sqlite3
+data/pmu/notes.sqlite3
+data/pokerstars/notes.sqlite3

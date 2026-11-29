@@ -1,0 +1,8 @@
+Grilles préflop 6-max embarquées : preflop6v2_20bb.json à preflop6v2_200bb.json.
+
+Source : dépôt Solveur, cycles du 26 octobre 2026, dossier candidate.
+Ce ne sont pas les fichiers locaux tools/heurfree/preflop6/out2 du PC.
+SOLVIA_SOLVER_DATA peut pointer vers ce dossier du PC s'il est plus récent.
+
+Les grilles de limp (limp_<position>_<profondeur>bb.json) ne sont pas dans le dépôt Solveur.
+Sans elles, un pot limpé n'a pas de ligne Solveur. Le conseil continue.

@@ -1,0 +1,13 @@
+{
+  "table": "PMU MTT Turbo PKO 721 | Hold'em",
+  "records": [
+    {"type": "table_text", "label": "Ante: 50", "shown": true, "object": "ante-1"},
+    {"type": "table_text", "label": "Level 4", "shown": true, "object": "level-1"},
+    {"type": "table_text", "label": "Players remaining: 125", "shown": true, "object": "remaining-1"},
+    {"type": "table_text", "label": "Places paid: 18", "shown": true, "object": "paid-1"},
+    {"type": "table_text", "label": "Prize pool: 1000 EUR", "shown": true, "object": "pool-1"},
+    {"type": "table_text", "label": "Bounty: 20 EUR", "shown": true, "object": "bounty-1"},
+    {"type": "table_text", "label": "Ante: 999", "shown": false, "object": "hidden-ante"},
+    {"type": "table_text", "label": "Players remaining: 1", "shown": true, "object": "hero-seat-label", "hero": true}
+  ]
+}

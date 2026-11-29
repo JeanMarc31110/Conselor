@@ -1,0 +1,26 @@
+{
+  "format": "auto",
+  "backend": "codex",
+  "codex_route": "street",
+  "codex_model": "gpt-6-luna",
+  "codex_expert_model": "gpt-6.1-sol",
+  "codex_effort": "low",
+  "hud_db": "data/pmu/hud_cash.sqlite3",
+  "hud_db_tournament": "data/pmu/hud_mtt.sqlite3",
+  "hud_db_jackpot": "data/pmu/hud_jackpot.sqlite3",
+  "notes_db": "data/pmu/notes.sqlite3",
+  "rooms": {
+    "pmu": {
+      "hud_db": "data/pmu/hud_cash.sqlite3",
+      "hud_db_tournament": "data/pmu/hud_mtt.sqlite3",
+      "hud_db_jackpot": "data/pmu/hud_jackpot.sqlite3",
+      "notes_db": "data/pmu/notes.sqlite3"
+    },
+    "pokerstars": {
+      "hud_db": "data/pokerstars/hud_cash.sqlite3",
+      "hud_db_tournament": "data/pokerstars/hud_mtt.sqlite3",
+      "hud_db_jackpot": "data/pokerstars/hud_jackpot.sqlite3",
+      "notes_db": "data/pokerstars/notes.sqlite3"
+    }
+  }
+}

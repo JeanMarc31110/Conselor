@@ -1,0 +1,8 @@
+{
+  "table": "PMU Satellite MTT 722 | Hold'em",
+  "records": [
+    {"type": "table_text", "label": "Ante: 100 BB", "shown": true, "object": "ante-2"},
+    {"type": "table_text", "label": "Niveau 7", "shown": true, "object": "level-2"},
+    {"type": "table_text", "label": "Places payées: 10", "shown": true, "object": "paid-2"}
+  ]
+}

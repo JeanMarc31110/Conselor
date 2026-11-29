@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session sessioncode="tournament-fixture">
+  <game gamecode="g-mtt-pko" gametype="MTT Turbo PKO">
+    <general><startdate>2026-11-09 11:00:00</startdate><players>
+      <player name="Open" win="0" rakeamount="0" startingstack="200€"/>
+      <player name="Pko3" win="0" rakeamount="0" startingstack="160€"/>
+      <player name="Caller" win="20€" rakeamount="0" startingstack="180€"/>
+    </players></general>
+    <round no="0"><action player="Open" type="2" sum="2€"/></round>
+    <round no="1">
+      <action player="Open" type="23" sum="4€"/>
+      <action player="Pko3" type="23" sum="14€"/>
+      <action player="Caller" type="23" sum="36€"/>
+      <action player="Open" type="0" sum="0€"/>
+      <action player="Pko3" type="0" sum="0€"/>
+    </round>
+  </game>
+</session>

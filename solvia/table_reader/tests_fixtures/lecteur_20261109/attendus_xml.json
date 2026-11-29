@@ -1,0 +1,944 @@
+{
+ "qq_relance_repetee": {
+  "hand": "9159509349",
+  "root": "0x223d7ef7f80",
+  "file": "qq_relance_repetee_9159509349.jsonl.gz",
+  "source_capture": "session-20261109-112201.jsonl",
+  "source_xml": "5899671387.xml",
+  "decisions": [
+   {
+    "ts": 1794221540688,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ]
+    ]
+   },
+   {
+    "ts": 1794221555467,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "6",
+      "RAISE",
+      2.48
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      11.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ]
+    ]
+   },
+   {
+    "ts": 1794221576130,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "6",
+      "RAISE",
+      2.48
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      11.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "6",
+      "RAISE",
+      23.52
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      100.0
+     ]
+    ]
+   }
+  ]
+ },
+ "call_repete_vu_au_flop": {
+  "hand": "9159497242",
+  "root": "0x223ca3ca6c0",
+  "file": "call_repete_vu_au_flop_9159497242.jsonl.gz",
+  "source_capture": "session-20261109-112201.jsonl",
+  "source_xml": "5899666056.xml",
+  "decisions": [
+   {
+    "ts": 1794220725931,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ]
+    ]
+   },
+   {
+    "ts": 1794220736555,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      2.0
+     ]
+    ]
+   },
+   {
+    "ts": 1794220744913,
+    "street": "flop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      2.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      2.0
+     ]
+    ]
+   }
+  ]
+ },
+ "bb_payee_par_nouveau_joueur": {
+  "hand": "9155746865",
+  "root": "0x20e1578c120",
+  "file": "bb_payee_par_nouveau_joueur_9155746865.jsonl.gz",
+  "source_capture": "session-20261106-154705.jsonl",
+  "source_xml": "5898833366.xml",
+  "decisions": [
+   {
+    "ts": 1793977230357,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "3",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "CALL",
+      1.0
+     ]
+    ]
+   },
+   {
+    "ts": 1793977243606,
+    "street": "flop",
+    "actions": [
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "3",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "10",
+      "RAISE",
+      4.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "CALL",
+      4.0
+     ],
+     [
+      "flop",
+      "8",
+      "CHECK",
+      null
+     ]
+    ]
+   }
+  ]
+ },
+ "attache_en_cours_de_main": {
+  "hand": "9146245337",
+  "root": "0x1cc70af9770",
+  "file": "attache_en_cours_de_main_9146245337.jsonl.gz",
+  "source_capture": "session-20261030-085905.jsonl",
+  "source_xml": "5896730120.xml",
+  "decisions": [
+   {
+    "ts": 1793347153713,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "8",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      4.5
+     ]
+    ]
+   }
+  ]
+ },
+ "bb_plus_sb_morte": {
+  "hand": "9158193801",
+  "root": "0x2488eeada00",
+  "file": "bb_plus_sb_morte_9158193801.jsonl.gz",
+  "source_capture": "session-20261108-113751.jsonl",
+  "source_xml": "5899382874.xml",
+  "decisions": [
+   {
+    "ts": 1794135723892,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ]
+    ]
+   },
+   {
+    "ts": 1794135756272,
+    "street": "flop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      6.0
+     ],
+     [
+      "preflop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      6.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ]
+    ]
+   },
+   {
+    "ts": 1794135768088,
+    "street": "flop",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      6.0
+     ],
+     [
+      "preflop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      6.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "flop",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "1",
+      "BET",
+      6.4
+     ]
+    ]
+   },
+   {
+    "ts": 1794135778324,
+    "street": "turn",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      6.0
+     ],
+     [
+      "preflop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      6.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "flop",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "1",
+      "BET",
+      6.4
+     ],
+     [
+      "flop",
+      "5",
+      "CALL",
+      6.4
+     ],
+     [
+      "flop",
+      "10",
+      "CALL",
+      6.4
+     ]
+    ]
+   },
+   {
+    "ts": 1794135789768,
+    "street": "river",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      6.0
+     ],
+     [
+      "preflop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      6.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "flop",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "1",
+      "BET",
+      6.4
+     ],
+     [
+      "flop",
+      "5",
+      "CALL",
+      6.4
+     ],
+     [
+      "flop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "turn",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "turn",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "turn",
+      "1",
+      "CHECK",
+      null
+     ]
+    ]
+   },
+   {
+    "ts": 1794135816358,
+    "street": "river",
+    "actions": [
+     [
+      "preflop",
+      "6",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "3",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "5",
+      "RAISE",
+      6.0
+     ],
+     [
+      "preflop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "preflop",
+      "1",
+      "CALL",
+      6.0
+     ],
+     [
+      "preflop",
+      "3",
+      "FOLD",
+      null
+     ],
+     [
+      "flop",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "flop",
+      "1",
+      "BET",
+      6.4
+     ],
+     [
+      "flop",
+      "5",
+      "CALL",
+      6.4
+     ],
+     [
+      "flop",
+      "10",
+      "CALL",
+      6.4
+     ],
+     [
+      "turn",
+      "5",
+      "CHECK",
+      null
+     ],
+     [
+      "turn",
+      "10",
+      "CHECK",
+      null
+     ],
+     [
+      "turn",
+      "1",
+      "CHECK",
+      null
+     ],
+     [
+      "river",
+      "5",
+      "BET",
+      10.0
+     ],
+     [
+      "river",
+      "10",
+      "RAISE",
+      30.0
+     ],
+     [
+      "river",
+      "1",
+      "FOLD",
+      null
+     ]
+    ]
+   }
+  ]
+ },
+ "call_de_cloture_ordonne": {
+  "hand": "9158207490",
+  "root": "0x2488f4d5ba0",
+  "file": "call_de_cloture_ordonne_9158207490.jsonl.gz",
+  "source_capture": "session-20261108-113751.jsonl",
+  "source_xml": "5899382783.xml",
+  "decisions": [
+   {
+    "ts": 1794136569848,
+    "street": "preflop",
+    "actions": [
+     [
+      "preflop",
+      "8",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      2.0
+     ],
+     [
+      "preflop",
+      "5",
+      "CALL",
+      2.0
+     ]
+    ]
+   },
+   {
+    "ts": 1794136592757,
+    "street": "flop",
+    "actions": [
+     [
+      "preflop",
+      "8",
+      "CALL",
+      1.0
+     ],
+     [
+      "preflop",
+      "10",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "1",
+      "RAISE",
+      2.0
+     ],
+     [
+      "preflop",
+      "5",
+      "CALL",
+      2.0
+     ],
+     [
+      "preflop",
+      "6",
+      "RAISE",
+      25.0
+     ],
+     [
+      "preflop",
+      "8",
+      "CALL",
+      25.0
+     ],
+     [
+      "preflop",
+      "1",
+      "FOLD",
+      null
+     ],
+     [
+      "preflop",
+      "5",
+      "FOLD",
+      null
+     ]
+    ]
+   }
+  ]
+ }
+}
